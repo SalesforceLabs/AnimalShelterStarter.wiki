@@ -8,6 +8,6 @@ What you need to know to configure the app.
 ## Getting Started
 How to use the app.
 
-## Breeds Migration
+## [Breeds Migration](https://github.com/SalesforceLabs/AnimalShelterStarter/wiki/Breeds-Migration)
 Specific document to migrated to the Breeds object introduced in version 1.12
 
