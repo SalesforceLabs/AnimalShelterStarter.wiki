@@ -36,13 +36,13 @@ Also ensure that this is evaluated against the larger technology roadmap, Salesf
 ## Quick Start Checklist
 Once you have installed Animal Shelter Starter, follow this checklist to confirm correct configuration.  All of these actions are done in Setup 
 
-[] Enable Path
-[] Update Page Layout assignments on the Animal Action Object
-Update Page Layout assignments on the Location Object
-Update Page Layout assignments on the Contact Object (optional)
-Load Breeds Data (See Breeds Migration document)
-Review and check Flows
-Review and check Custom Settings
+* Enable Path
+* Update Page Layout assignments on the Animal Action Object
+* Update Page Layout assignments on the Location Object
+* Update Page Layout assignments on the Contact Object (optional)
+* Load Breeds Data (See Breeds Migration document)
+* Review and check Flows
+* Review and check Custom Settings
 
 
 
