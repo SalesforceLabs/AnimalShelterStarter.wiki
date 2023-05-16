@@ -2,7 +2,7 @@
 
 This is where you will find all the current documentation for the Animal Shelter Starter pack App!
 
-## Implementation Guide
+## [Implementation Guide](https://github.com/SalesforceLabs/AnimalShelterStarter/wiki/Implementation-Guide)
 What you need to know to configure the app.
 
 ## Getting Started
