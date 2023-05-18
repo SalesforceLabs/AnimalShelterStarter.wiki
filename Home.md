@@ -1,3 +1,5 @@
+![Animal Shelter Starter Logo](https://github.com/SalesforceLabs/AnimalShelterStarter/blob/master/docs/images/Animal_Shelter_Starter.png)
+
 # Welcome to the Animal Shelter Starter wiki!
 
 This is where you will find all the current documentation for the Animal Shelter Starter pack App!
