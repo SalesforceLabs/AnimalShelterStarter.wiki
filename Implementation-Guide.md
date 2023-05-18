@@ -47,7 +47,7 @@ Once you have installed Animal Shelter Starter, follow this checklist to confirm
 # Architecture
 ## Data Model
 
-`Image Here`
+![Entity Relationship Diagram](https://github.com/SalesforceLabs/AnimalShelterStarter/blob/master/docs/images/Animal%20Shelter%20ERD%20-%20Version%200.7.png)
 
 ## Standard Object Usage
 As can be seen in the data model diagram above, only the Account and Contact standard objects are used in the app.
