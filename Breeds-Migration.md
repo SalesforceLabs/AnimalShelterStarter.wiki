@@ -1,7 +1,4 @@
 # Introduction
-
-![Exclamation](https://github.com/SalesforceLabs/AnimalShelterStarter/blob/master/docs/images/Note_icon.svg.png). Note:  This documentation is only applicable if you are upgrading from version 1.12 or previous.
-
 If you have installed Animal Shelter Starter Pack post November 16th 2022 for the first time you will automatically be using the new Breeds solution, therefore no action needs to be taken.  However, if you are upgrading from a previous version you will need to follow the steps outlined in this document to take advantage of the new Breeds solution
 
 # Considerations
