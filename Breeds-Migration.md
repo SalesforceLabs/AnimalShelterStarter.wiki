@@ -1,5 +1,8 @@
 # Introduction
-Detailed here is the migration process and steps to migrate to the new Breeds solution introduced in version 1.12 of the Animal Shelter Starter Pack.
+
+![Exclamation](https://github.com/SalesforceLabs/AnimalShelterStarter/blob/master/docs/images/Note_icon.svg.png)
+
+Documented here is the migration process and steps to migrate to the new Breeds solution introduced in version 1.12 of the Animal Shelter Starter Pack.
 
 If you have installed Animal Shelter Starter Pack post November 16th 2022 for the first time you will automatically be using the new Breeds solution, therefore no action needs to be taken.  However, if you are upgrading from a previous version you will need to follow the steps outlined in this document to take advantage of the new Breeds solution
 
